@@ -6,9 +6,6 @@ ONLINE GROCERY  & SPICES SHOPPING is an eCommerce based web application for our 
 This project should not be modified in any way and used anywhere else without my permission.
 
 
-# GitHub Repository
-https://github.com/kumar-shashank/online_grocery_shopping/
-
 # Technologies Used
 Frontend Languages: HTML, CSS, and Client-Side JavaScript
 Backend: PHP7 & MySQL
@@ -37,7 +34,6 @@ Open a browser and test wether the setup works or not by visiting the home page.
 However some important usernames and passwords are provided below :
 
 Username of admin is "admin@gmail.com" & password is "password".
-Username of the user is their "shashankkumar269@gmail.com" & password is "password".
 
 # Installing XAMPP
 Xampp Server 3.4
